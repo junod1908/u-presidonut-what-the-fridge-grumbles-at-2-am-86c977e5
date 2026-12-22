@@ -17,6 +17,7 @@ LINE = (
 
 
 def main() -> None:
+    # Gate: one line, 1..139 characters (this line is 112).
     assert 1 <= len(LINE) <= 139, len(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
